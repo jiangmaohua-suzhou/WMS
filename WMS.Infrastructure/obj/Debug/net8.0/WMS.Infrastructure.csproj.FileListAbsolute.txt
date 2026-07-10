@@ -1,0 +1,17 @@
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.AssemblyInfo.cs
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.deps.json
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.dll
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Infrastructure.pdb
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Application.dll
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Domain.dll
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Application.pdb
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\bin\Debug\net8.0\WMS.Domain.pdb
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infr.677E6FEF.Up2Date
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.dll
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\refint\WMS.Infrastructure.dll
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\WMS.Infrastructure.pdb
+C:\Users\Chris_jiang\source\repos\WMS\WMS.Infrastructure\obj\Debug\net8.0\ref\WMS.Infrastructure.dll
